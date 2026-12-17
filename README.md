@@ -1,53 +1,32 @@
-Hi there 👋, I'm Rudra Patel!
+# Hi, I'm Rudra Patel 👋
 
- Student | 💻 Web Developer 
+### ☕ Java Developer
 
-I enjoy building real projects and learning by doing — from web apps to creative tech ideas.
+Computer Engineering student passionate about Java development, object-oriented programming, and problem-solving.
 
- 🔭 I’m currently working on
-* Small web projects using HTML, CSS, and JavaScript  
-* Exploring backend basics with Node.js  
+- ☕ Focused on Java and OOP.
+- 💻 Practicing Data Structures & Algorithms.
+- 🚀 Building projects with Java.
+- 🌱 Always learning and improving my coding skills.
 
- 👯 I’m looking to collaborate on
-* Hackathons and beginner-friendly open-source projects  
+### 🛠️ Tech Stack
 
- 🤝 I’m looking for help with
-* Backend fundamentals  
-* Real-world project building  
+<p>
+  <img src="https://skillicons.dev/icons?i=java,mysql,git,github,vscode" />
+</p>
 
- 🌱 I’m currently learning
-* Data Structures (basics)  
-* JavaScript & Node.js  
-* Full-stack web development  
+### 📊 GitHub Statistics
 
- 💬 Ask me about
-* HTML, CSS, JavaScript basics  
-* Hackathons & teamwork  
+<p>
+  <img src="https://github-readme-stats.vercel.app/api?username=RudraPatel-19&show_icons=true&theme=github_dark&hide_border=true" height="150" />
+</p>
 
- ⚡ Fun fact
-* I enjoy turning ideas into working projects 🚀  
+### 🔗 Connect
 
-👨‍💻 About Me
-* 🎓 Student passionate about tech & creativity  
-* 💻 Building web apps (HTML, CSS, JavaScript)  
-* 🎬 Interested in filmmaking & visual storytelling  
-* 🔧 Exploring Arduino & hardware projects  
+[![GitHub](https://img.shields.io/badge/GitHub-RudraPatel--19-181717?style=for-the-badge&logo=github)](https://github.com/RudraPatel-19)
 
- 🛠️ Tech Stack
-Frontend: HTML, CSS, JavaScript  
-Backend (Learning): Node.js, Express  
-Database (Learning): MongoDB / Firebase  
-Languages: C, C++, Java, Python  
-Tools: Git, GitHub, VS Code, Arduino IDE, Vercel  
+---
 
- 📌 Current Focus
-* 🚀 Hackathon projects  
-* 🛒 Basic eCommerce website  
-* 📈 Improving backend understanding  
-
- 📂 Projects
-* 🛒 E-Commerce Website – Cart, login UI  
-* 🧠 Hackathon Projects – Problem-solving ideas  
-
- 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/_heyitzrudra_) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)]( https://www.linkedin.com/in/rudra-patel-710455323/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:rudrakumar2006.patel@gmail.com) 
+<p align="center">
+  <i>Code. Learn. Grow.</i>
+</p>
